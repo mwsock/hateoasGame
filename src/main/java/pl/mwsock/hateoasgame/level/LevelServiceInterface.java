@@ -1,8 +1,11 @@
 package pl.mwsock.hateoasgame.level;
 
 public interface LevelServiceInterface {
-    public LevelDto start(String name);
-    public LevelDto lookAround();
-    public LevelDto inspect();
-    public LevelDto goForward();
+    LevelDto start(String name);
+    LevelDto lookAround();
+    LevelDto inspect();
+    LevelDto goForward();
+    LevelDto goBackward(); // Added
+    LevelDto turnLeft();   // Added
+    LevelDto turnRight();  // Added
 }
